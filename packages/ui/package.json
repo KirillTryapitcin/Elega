@@ -31,7 +31,7 @@
     "@elega/config": "workspace:*",
     "@fontsource-variable/onest": "5.3.1",
     "@storybook/addon-themes": "10.6.1",
-    "@storybook/react-vite": "10.6.1",
+    "@storybook/react-vite": "11.0.0",
     "@tailwindcss/vite": "4.3.3",
     "@testing-library/react": "16.3.3",
     "@types/react": "19.3.0",
