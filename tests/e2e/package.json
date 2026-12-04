@@ -8,9 +8,9 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.13.0",
+    "@axe-core/playwright": "4.14.1",
     "@elega/config": "workspace:*",
-    "@playwright/test": "1.63.0",
+    "@playwright/test": "1.65.2",
     "@types/node": "22.20.5"
   }
 }
